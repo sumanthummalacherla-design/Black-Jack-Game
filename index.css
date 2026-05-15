@@ -1,0 +1,32 @@
+header{
+    text-align: center;
+    font-size: 30px;
+    color: black;
+}
+body{
+background-image: url(Table.jpg);
+background-size: cover;
+color: #a70b0b;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap:20px;
+font-family: Arial, Helvetica, sans-serif;
+font-size:xx-large;
+font-weight: 600;
+}
+button{
+    background-color: #fee402;
+    color:#463f3a;
+    font-size: medium;
+    font-family: 'Trebuchet MS', Helvetica, serif;
+    font-weight: 600;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: #f0c419;
+    box-shadow: #fee402 0px 0px 10px;
+}
